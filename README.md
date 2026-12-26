@@ -1,2 +1,2 @@
-# AGILE--TEAM-PROJECT-
+# AGILE-TEAM-PROJECT
 Mini project for Agile Practical 
